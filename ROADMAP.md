@@ -12,17 +12,15 @@ Nothing finished yet.
 
 ## Now
 
-Nothing is being built right now.
+- **story: greet function \(compliant case\)** · doing · [#1](https://github.com/klickbae8yt-star/shipquick-child-test/issues/1)
+- **story: negative fixtures \(never merged\)** · doing · [#2](https://github.com/klickbae8yt-star/shipquick-child-test/issues/2)
 
 ## Next
 
-### Other work
-
-- story: greet function \(compliant case\) [#1](https://github.com/klickbae8yt-star/shipquick-child-test/issues/1)
-- story: negative fixtures \(never merged\) [#2](https://github.com/klickbae8yt-star/shipquick-child-test/issues/2)
+Nothing is queued.
 
 ## Board
 
 | To do | Doing | Review | Done |
 | --- | --- | --- | --- |
-| story: greet function \(compliant case\) [#1](https://github.com/klickbae8yt-star/shipquick-child-test/issues/1)<br><br>story: negative fixtures \(never merged\) [#2](https://github.com/klickbae8yt-star/shipquick-child-test/issues/2) |  |  |  |
+|  | story: greet function \(compliant case\) [#1](https://github.com/klickbae8yt-star/shipquick-child-test/issues/1)<br><br>story: negative fixtures \(never merged\) [#2](https://github.com/klickbae8yt-star/shipquick-child-test/issues/2) |  |  |
